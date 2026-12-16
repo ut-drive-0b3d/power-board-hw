@@ -1,0 +1,93 @@
+*
+*
+G04 build number: 000001 generated Gerber (RS-274-X) file*
+G04 PC Version=2.1*
+*
+%IN "LINEFO_v3.1_micro.pcb"*%
+*
+%MOIN*%
+*
+%FSLAX35Y35*%
+*
+*
+*
+*
+G04 PC Standard Apertures*
+*
+*
+G04 Thermal Relief Aperture macro.*
+%AMTER*
+1,1,$1,0,0*
+1,0,$1-$2,0,0*
+21,0,$3,$4,0,0,45*
+21,0,$3,$4,0,0,135*
+%
+*
+*
+G04 Annular Aperture macro.*
+%AMANN*
+1,1,$1,0,0*
+1,0,$2,0,0*
+%
+*
+*
+G04 Odd Aperture macro.*
+%AMODD*
+1,1,$1,0,0*
+1,0,$1-0.005,0,0*
+%
+*
+*
+G04 PC Custom Aperture Macros*
+*
+*
+*
+*
+*
+*
+G04 PC Aperture Table*
+*
+%ADD038C,0.001*%
+%ADD098C,0.01181*%
+*
+*
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_v3.1_micro.pcb - circuitry*
+%LPD*%
+*
+*
+G04 PC Custom Flashes*
+G04 Layer Name LINEFO_v3.1_micro.pcb - flashes*
+%LPD*%
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_v3.1_micro.pcb - circuitry*
+%LPD*%
+*
+G54D38*
+G54D98*
+G01X2753504Y1968504D02*
+X1968504D01*
+Y2518504*
+X2753504*
+Y1968504*
+X2006004Y2058504D02*
+X2228504D01*
+Y2048504*
+X2006004*
+Y2058504*
+Y2041004D02*
+Y1976004D01*
+X2016004*
+Y2041004*
+X2006004*
+X2218504D02*
+X2228504D01*
+Y1976004*
+X2218504*
+Y2041004*
+X0Y0D02*
+M02*

@@ -1,0 +1,103 @@
+*
+*
+G04 build number: 000001 generated Gerber (RS-274-X) file*
+G04 PC Version=2.1*
+*
+%IN "LINEFO_v3_motors.pcb"*%
+*
+%MOIN*%
+*
+%FSLAX35Y35*%
+*
+*
+*
+*
+G04 PC Standard Apertures*
+*
+*
+G04 Thermal Relief Aperture macro.*
+%AMTER*
+1,1,$1,0,0*
+1,0,$1-$2,0,0*
+21,0,$3,$4,0,0,45*
+21,0,$3,$4,0,0,135*
+%
+*
+*
+G04 Annular Aperture macro.*
+%AMANN*
+1,1,$1,0,0*
+1,0,$2,0,0*
+%
+*
+*
+G04 Odd Aperture macro.*
+%AMODD*
+1,1,$1,0,0*
+1,0,$1-0.005,0,0*
+%
+*
+*
+G04 PC Custom Aperture Macros*
+*
+*
+*
+*
+*
+*
+G04 PC Aperture Table*
+*
+%ADD038C,0.001*%
+%ADD098C,0.01181*%
+*
+*
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_v3_motors.pcb - circuitry*
+%LPD*%
+*
+*
+G04 PC Custom Flashes*
+G04 Layer Name LINEFO_v3_motors.pcb - flashes*
+%LPD*%
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_v3_motors.pcb - circuitry*
+%LPD*%
+*
+G54D38*
+G54D98*
+G01X2373504Y2538504D02*
+X2363504Y2528504D01*
+X1978504*
+X1968504Y2538504*
+Y3068504*
+X1978504Y3078504*
+X2363504*
+X2373504Y3068504*
+Y3043504*
+X2363504Y3033504*
+X2331004*
+X2328504Y3031004*
+Y2963504*
+X2356004Y2936004*
+X2408504*
+X2413504Y2931004*
+Y2718504*
+X2408504Y2713504*
+X2356004*
+X2328504Y2686004*
+Y2576004*
+X2331004Y2573504*
+X2363504*
+X2373504Y2563504*
+Y2538504*
+X2146004Y2627254D02*
+X2039754D01*
+Y2572254*
+X2146004*
+Y2627254*
+X0Y0D02*
+M02*
